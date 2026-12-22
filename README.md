@@ -11,7 +11,7 @@
 
 **Rules that hide, or allow only, payment and shipping methods at checkout, for Adobe Commerce, built as an App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Admin guide](docs/admin.md) · [Rule format](docs/rules.md) · [Webhooks](docs/webhooks.md) · [Contributing](CONTRIBUTING.md)
 
